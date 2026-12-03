@@ -8,9 +8,12 @@
 [![X](https://img.shields.io/badge/X-@Tomodovodoo-000000?style=flat&logo=x&logoColor=white)](https://x.com/Tomodovodoo)
 [![Codewars](https://img.shields.io/badge/Codewars-Tomodovodoo-B1361E?style=flat&logo=codewars&logoColor=white)](https://www.codewars.com/users/Tomodovodoo)
 
-I build AI/data systems and verification automation, and I'm a math aficionado.
-At SoundImports I'm the project owner of Acqui, our in-house purchasing and data analysis tool. Outside work I co-authored a [set theory preprint](https://arxiv.org/abs/2609.06856) and orchestrated its full formalization in Lean.
-My background is a BSc in Chemistry from the University of Groningen, with thesis work on graph neural networks for NMR prediction.
+I build AI/data systems, work on lean formalized math libraries, and I'm a math aficionado.
+At SoundImports I'm the project owner of Acqui, our in-house purchasing and data analysis tool.
+
+Outside work I recently won the Mathathon with my team working on [Barnette's conjecture](https://barnette-conjecture.github.io/), and co-authored a [set theory preprint](https://arxiv.org/abs/2609.06856) and orchestrated its full formalization in Lean.
+
+I have a BSc in Chemistry from the University of Groningen, with my thesis work on graph neural networks for NMR prediction.
 
 Groningen, The Netherlands. Dutch and English.
 
@@ -21,8 +24,9 @@ Groningen, The Netherlands. Dutch and English.
 - Full-time AI engineer at SoundImports: project owner of Acqui, built end to end (algorithms, AWS hosting, data lake design, UI/UX).
 - Formal mathematics in Lean: set theory, number theory, Erdos problems, and AI-assisted proof workflows.
 - HeXO: a self-play MCTS engine with custom Triton GPU kernels and a novel graph-search scheduling algorithm.
+- Crab: A (private) WIP SOTA engine for Scrabble, a game currently still bested by humans due to its low signal to output ratio by tile drawing variance and large statespace.
 - BazaarML: a gym-like ML environment for *The Bazaar*, built from a full simulator and card-mechanics engine.
-- Computational mathematics: I frequently enjoy Project Euler, Codewars, and creating and solving competitive programming puzzles.
+- Computational mathematics: I enjoyed Project Euler, Codewars, and creating and solving competitive programming puzzles.
 
 ---
 
@@ -49,13 +53,14 @@ Current work includes problem-specific formalization efforts for problems such a
 
 ### [BaanSoliciteren](https://github.com/Tomodovodoo/BaanSoliciteren)
 
-Agentic job-application tracker built with Python, JSON files, and Gmail integration. Got me a job, so a dead project once it fulfilled its task!
+Agentic job-application tracker built with Python, JSON files, and Gmail integration before this went into the convex hull of LLMs. Got me a job, so a dead project once it fulfilled its task!
 It extracts vacancy data, scores roles, handles application emails, updates statuses, and archives stale applications.
 
 ### [Hadamard_668](https://github.com/Tomodovodoo/Hadamard_668)
 
 Research/search notes for the order-668 Hadamard matrix problem.
 This is partial progress and failed routes: base-sequence attempts, cyclic/SDS searches, and route-ranking artifacts. Good partials but nowhere close to a solve.
+Solved by Levent in the middle of 2026, this was prior to it the best attempts.
 
 ### [Collection-of-Projects](https://github.com/Tomodovodoo/Collection-of-Projects)
 
@@ -71,21 +76,19 @@ My first major Lean milestone was a fully agentic solution and [Lean formalizati
 Since then:
 
 - [Prill's problem](https://www.problemsilike.com/14) on Daniel Litt's problem list: solved in all genera with GPT-5.6.
-- [New Foundations](https://github.com/Tomodovodoo/NF_neg_WPP): a 17,174-line Lean proof that NF refutes the weak partition principle.
+- [New Foundations](https://github.com/Tomodovodoo/NF_neg_WPP): a 17,174-line Lean proof that NF refutes the weak partition principle, done because of an online argument with [Elliott Glazer](https://x.com/ElliotGlazer/status/2105817030050164957)
 - [PrimeNumberTheoremAnd](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pulls?q=is%3Apr+author%3ATomodovodoo+is%3Amerged): merged Lean proofs built with Aristotle and AI agents.
-- Accepted participant in the [Caltech Mathathon 2026](https://mathathonchallenge.com/).
-
-I focus on handling AI systems and tackling their weak points. In math, Lean proofs, tests, adversarial review, and multi-agent adversarial prompting are strong tools right now, and I aim to make the most of them.
+- Winner of the Combinatorics category of [Caltech Mathathon 2026](https://mathathonchallenge.com/).
 
 ---
 
 ## Skills
 
-**Programming:** Python, Lean, SQL, JavaScript, Triton  
-**AI/ML:** PyTorch, TensorFlow, scikit-learn, RDKit, model evaluation, data pipelines  
-**Data:** pandas, NumPy, Matplotlib, Jupyter, Excel, JSON/CSV/SQL workflows  
-**Tools:** Git, Linux, Windows, AWS, API automation, browser/app agents, Jira  
-**Science:** analytical chemistry, biochemistry, NMR, BSL-2 lab work, molecular data
+**Programming:** Whatever you need me to nowadays. Rust, Python, Triton
+**AI/ML:** PyTorch, TensorFlow, or anything you need
+**Data:** I write research papers on data analysis in my work. Any tools
+**Tools:** Git, Linux, Windows, AWS, T3 Code, any good coding agents.
+**Science:** analytical chemistry, biochemistry, NMR, BSL-2 lab work, molecular data, Formalization, Math, Economics.
 
 
 ---
@@ -93,7 +96,8 @@ I focus on handling AI systems and tackling their weak points. In math, Lean pro
 ## Experience
 
 **AI Engineer, SoundImports** - project owner of Acqui: algorithms, AWS hosting, data lake design, and UI/UX.  
-**Research and Lean formalization, Open Source** - set theory preprint, number theory, proof development, and AI-assisted formalization.  
+**Research and Lean formalization, Open Source** - set theory preprint, number theory, proof development, and formalization.
+**First ever Mathathon** Won the first public hackathon with my great team Convex Curiosity.
 **BSc Chemistry, University of Groningen** - thesis on graph neural networks for NMR prediction (Pollice Group): datasets, Optuna hyperparameter optimization, HPC with Slurm.  
 **Teamspot / Odido / Chess.com** - QA, bug testing, support, moderation, project coordination, and process improvement (Chess.com Member of the Year 2021).
 
